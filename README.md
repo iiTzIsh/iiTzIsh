@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./header_dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./header_light.svg">
-  <img src="./header_light.svg" width="100%" alt="Ishara Madusanka - Data Science · Data Engineering">
+  <source media="(prefers-color-scheme: dark)" srcset="./header_dark_v2.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./header_light_v2.svg">
+  <img src="./header_light_v2.svg" width="100%" alt="Ishara Madusanka - Data Science · Data Engineering">
 </picture>
 
 [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) &nbsp;·&nbsp; [Email](mailto:YOUR_EMAIL) &nbsp;·&nbsp; [Portfolio](https://YOUR_SITE) &nbsp;·&nbsp; [Resume](https://YOUR_RESUME_LINK)
