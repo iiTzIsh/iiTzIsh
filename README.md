@@ -1,38 +1,41 @@
 <div align="center">
 
-<!-- ============ HEADER ============ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2E9EF7&height=200&section=header&text=Ishara%20Madusanka&fontSize=48&fontColor=ffffff&fontAlignY=38&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./header_dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./header_light.svg">
+  <img src="./header_light.svg" width="100%" alt="Ishara Madusanka - Data Science · Data Engineering">
+</picture>
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=BSc+(Hons)+IT+-+Data+Science+%40+SLIIT;Building+ML+%2F+NLP+%26+Robotics+Side+Projects;Turning+Data+Into+Decisions" alt="Typing SVG" />
-
-</div>
-
-<br/>
-
-
-<a href="https://linkedin.com/in/hpimadusanka"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=2E9EF7" /></a>
-<a href="mailto:hpimadusanka@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=2E9EF7" /></a>
-<a href="https://github.com/iiTzIsh"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=2E9EF7" /></a>
-<a href="https://linkedin.com/in/hpimadusanka"><img src="https://img.shields.io/badge/Resume-0D1117?style=for-the-badge&logo=readdotcv&logoColor=2E9EF7" /></a>
-
-<br/>
-
-<img src="./about.svg" alt="About me" width="100%" />
-
-<br/><br/>
-
-<img src="./focus.svg" alt="What I do" width="100%" />
-
-<br/><br/>
-
-<img src="./stack.svg" alt="Tech stack" width="100%" />
-
-
-<br/><br/>
-
-<img src="./footer.svg" alt="Thanks for visiting" width="100%" />
-
+[LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) &nbsp;·&nbsp; [Email](mailto:YOUR_EMAIL) &nbsp;·&nbsp; [Portfolio](https://YOUR_SITE) &nbsp;·&nbsp; [Resume](https://YOUR_RESUME_LINK)
 
 </div>
+
+<br>
+
+I'm a data scientist and data engineer who enjoys the full journey of data: designing pipelines that move it reliably, and building models that make sense of it. Most of my work sits where **machine learning, NLP and data infrastructure** meet.
+
+### Now
+
+- Building end-to-end data pipelines and ML projects
+- Learning **Apache Spark** and **dbt**
+- Open to collaborating on data and AI/ML projects
+
+### Stack
+
+<img src="https://skillicons.dev/icons?i=py,postgres,mysql,mongodb,sklearn,pytorch,tensorflow,docker,aws,gcp,git,vscode&theme=dark" alt="Tech stack" />
+
+- **Languages** — Python, SQL, C++, JavaScript
+- **Data science & ML** — Pandas, NumPy, scikit-learn, PyTorch, TensorFlow, Hugging Face
+- **Data engineering** — Apache Spark, Airflow, Kafka, dbt, Docker
+- **Databases & cloud** — PostgreSQL, MySQL, MongoDB, AWS, Google Cloud
+
+### How I work
+
+- **Data quality first** — a model is only as good as the pipeline that feeds it
+- **Simple before clever** — clear, maintainable solutions over complex ones
+- **Measure everything** — decisions backed by metrics, not assumptions
+- **Ship end to end** — from raw data to a result people can actually use
+
+<br>
+
+<p align="center"><sub>Sri Lanka · Open to opportunities</sub></p>
