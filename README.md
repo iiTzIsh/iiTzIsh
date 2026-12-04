@@ -6,7 +6,7 @@
   <img src="./header_light_v2.svg" width="100%" alt="Ishara Madusanka - Data Science · Data Engineering">
 </picture>
 
-[LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) &nbsp;·&nbsp; [Email](mailto:YOUR_EMAIL) &nbsp;·&nbsp; [Portfolio](https://YOUR_SITE) &nbsp;·&nbsp; [Resume](https://YOUR_RESUME_LINK)
+[LinkedIn](linkedin.com/in/hpimadusanka/) &nbsp;·&nbsp; [Email](mailto:hpimadusanka@gmail.com) &nbsp;·&nbsp; [Portfolio](https://imadusanka.me) &nbsp;·&nbsp; [Resume](https://imadusanka.me)
 
 </div>
 
