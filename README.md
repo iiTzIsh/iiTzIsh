@@ -22,7 +22,7 @@ I'm a data scientist and data engineer who enjoys the full journey of data: desi
 
 ### Stack
 
-<img src="https://skillicons.dev/icons?i=py,postgres,mysql,mongodb,sklearn,pytorch,tensorflow,docker,aws,gcp,git,vscode&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=py,mysql,sklearn,pytorch,tensorflow,kafka,docker,azure,aws,gcp,linux,git,vscode&theme=dark" alt="Tech stack" />
 
 - **Languages** — Python, SQL, C++, JavaScript
 - **Data science & ML** — Pandas, NumPy, scikit-learn, PyTorch, TensorFlow, Hugging Face
